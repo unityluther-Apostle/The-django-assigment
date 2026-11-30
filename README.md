@@ -14,12 +14,12 @@ How it works?
 
 
 User info.    
-username                password              role
+username                      password                        role
 
 
 
-paul                    0755034229             admin
-alice                   testpass123            default user
+paul                          0755034229                     admin
+alice                         testpass123                   default user
 
 Screenshots
 
