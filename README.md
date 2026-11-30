@@ -10,6 +10,10 @@ How it works?
   Admin: logs in, creates/edits/deletes notices.
   Viewer: logs in, sees published notices only.
   Access is controlled with Django authentication and role checks.
+User info.
+username                password              role
+paul                    0755034229             admin
+alice                   testpass123            default user
 
 Screenshots
 
